@@ -1,6 +1,40 @@
 # 4. Takfir and Separation
 
-*Part 4 of 6 in a series on the main points of dispute between Ahmadi Muslims and mainstream Muslims. It describes the debate; it does not decide it.*
+*Part 4 of 6 in a series on the main points of dispute between Ahmadi Muslims and mainstream Muslims. The defence sheet argues the Ahmadi side; the rest describes the debate and does not decide it.*
+
+---
+
+## Defence sheet: the Ahmadi case in short
+
+*One side's case (main Jama'at), for use in discussion. The full account, with the other side's arguments, follows below.*
+
+**The position in one sentence:** Ahmadi talk of *kufr* means rejecting a man God sent, not leaving the ummah of Muhammad ﷺ, and separation in worship answered a takfir that came first.
+
+### Points to make
+
+1. **The takfir started with the opponents,** with the fatwa of 1891.
+2. **Takfir returns on the one who makes it.** *Ref: Bukhari 6103.*
+3. **Ahmadis never sought a law to declare anyone non-Muslim.** Ahmadis have been declared non-Muslim by law.
+4. **There is no agreed definition among those who exclude us.** *Ref: the Munir Report (see "07 - Are Ahmadis Muslims").*
+5. **Mainstream groups restrict prayer and marriage with each other too.** *Ref: "Takfir and Hostility Between Salafi, Deobandi, Barelvi and Wahhabi Movements".*
+
+### If they say... reply
+
+1. **"Your Caliph said we are outside the pale of Islam."** The statement exists. The explanation is that *kufr* has degrees (compare "a *kufr* less than *kufr*"), and the second Caliph told the 1953–54 inquiry he used it in that lesser sense.
+2. **"You don't pray behind us."** An imam who holds us to be unbelievers, or follows those who do, cannot lead us.
+3. **"You won't pray at our funerals."** The Jama'at's stated position: not for someone who openly called the founder a liar, but if there is no one else to pray over a Muslim, Ahmadis will.
+
+### Be ready for
+
+- **"Even if they have not heard his name"** (*The Truth about the Split*). This cannot be explained as a reply to takfir.
+- **"*Pakka kāfir*"** (*Kalimat-ul-Fasl*, 1915).
+- **The 1907 passage in *Haqiqat-ul-Wahi*,** which goes beyond the 1902 footnote. Do not quote 1902 alone.
+- **Stricter earlier rulings on funerals,** including for children.
+
+### Do not lean on
+
+- "Ahmadis have never called anyone *kāfir*": it is not true.
+- Muslim 1851 on dying without a pledge: its context is allegiance to a ruler, which an opponent will point out.
 
 ---
 
@@ -79,7 +113,7 @@ The passage critics quote most often comes from *A'ina-e-Sadaqat*. In the commun
 
 - **Congregational prayer.** Ahmadis do not pray behind non-Ahmadi imams. The reasons given:
   - the opposing ulama declared Ahmadis kāfir, so their imams, and those who follow them, cannot sensibly lead Ahmadis;
-  - Mirza Ghulam Ahmad wrote (as reported in the Ahmadi paper *Badr*, December 1908) that one who calls a believer kāfir becomes one himself, so how can Ahmadis pray behind him;
+  - Mirza Ghulam Ahmad is quoted (in the Ahmadi paper *Badr*, December 1908, printed after his death that May) as saying that one who calls a believer kāfir becomes one himself, so how can Ahmadis pray behind him;
   - the imam should be one who accepts the Imam whom God has sent in this age (Ahmadis cite the hadith "whoever dies without an oath of allegiance dies the death of the time of ignorance", Muslim 1851).
 - **Funeral prayers.** The Jama'at's stated position is that it does not offer the funeral prayer of someone who openly called Mirza Ghulam Ahmad a liar. But if a Muslim dies where no one else will pray over him, Ahmadis would offer it (behind their own imam), because a person who professed the *shahāda* should not be buried without one. Critics point to stricter earlier statements, including one by the second Caliph applying the rule even to the children of non-Ahmadis.
 - **Marriage.** The community restricts marriage outside the Jama'at, especially for Ahmadi women.

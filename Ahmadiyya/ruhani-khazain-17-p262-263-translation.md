@@ -5,8 +5,7 @@
 **Transcription:** read from the page images. The Qur'anic verses are given as printed; small diacritic slips in my transcription are possible, so check against the PDF for any citation.
 **Translation:** my own English translation. It tries to stay close to the Urdu rather than smooth it out.
 
-> **Verse numbers:** this edition counts *Bismillah* as verse 1, so its numbers are one higher than most English Qur'ans. Al-Jumu'ah 4 = 62:3, Al-A'raf 159 = 7:158, Al-Ma'idah 4 = 5:3, Al-Bayyinah 3–4 = 98:2–3, As-Saff 10 = 61:python -m pip install -r requirements.txt && python -m pip check
-
+> **Verse numbers:** this edition counts *Bismillah* as verse 1, so its numbers are one higher than most English Qur'ans. Al-Jumu'ah 4 = 62:3, Al-A'raf 159 = 7:158, Al-Ma'idah 4 = 5:3, Al-Bayyinah 3–4 = 98:2–3, As-Saff 10 = 61:9.
 
 ---
 
@@ -104,6 +103,7 @@ Mainstream Sunni and Shia scholars, and anti-Ahmadi writers, raise these objecti
 - The delay is attributed to **God's decision** ("God Almighty postponed it"), not to any failing of the Prophet.
 - The "second coming" is **by *burūz*** — a reflection of the Prophet through a follower, done "figuratively" (*majāzī*) — so in their view it is the Prophet's own work continuing, not a rival prophet completing it.
 - Mainstream Muslims also expect Islam's worldwide dominance in the end times through the Mahdi or the Messiah. Ahmadis say Mirza is describing that same expectation.
+- Classical commentary supports the timing. Al-Tabari and al-Qurtubi record, from Abu Hurayra and others, that the promise of prevailing over every religion (9:33, the same words as 61:9) is fulfilled when Jesus son of Mary comes. (Al-Tabari's chain from Abu Hurayra has an unnamed narrator.) If part of the Prophet's mission can be completed at the Messiah's coming without lowering him, the objection applies to the mainstream view too. *Ref: [al-Tabari and al-Qurtubi on 9:33](https://quran.ksu.edu.sa/tafseer/ibn-qortobi-tabary/sura9-aya33.html).*
 
 ### 5. Bottom line
 

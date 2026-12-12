@@ -1,8 +1,36 @@
 # 6. Jihad, Colonial-Era Politics and Loyalty to British Rule
 
-*Part 6 of 6 in a series on the main points of dispute between Ahmadi Muslims and mainstream Muslims. It covers what jihad means, the conditions on armed struggle, Mirza Ghulam Ahmad's position under British rule, and the objections to it. It describes the debate; it does not decide it.*
+*Part 6 of 6 in a series on the main points of dispute between Ahmadi Muslims and mainstream Muslims. It covers what jihad means, the conditions on armed struggle, Mirza Ghulam Ahmad's position under British rule, and the objections to it. The defence sheet argues the Ahmadi side; the rest describes the debate and does not decide it.*
 
 > **Note on verse numbers.** Standard numbering is used. In an Ahmadi Quran most verses are one number higher.
+
+---
+
+## Defence sheet: the Ahmadi case in short
+
+*One side's case, for use in discussion. The full account, with the other side's arguments, follows below.*
+
+**The position in one sentence:** jihad was not abolished; armed fighting has Quranic conditions, they were absent under the religious freedom of his time, and the task then was jihad by argument.
+
+### Points to make
+
+1. **Jihad is not simply war.** The Meccan command is to strive with the Quran "a great striving". *Ref: 25:52.*
+2. **Fighting is conditional.** It answers attack and expulsion for one's faith, without transgression, and ends in peace if the enemy inclines to it. *Ref: 22:39–40; 2:190; 8:61; 2:256.*
+3. **The condition was absent.** Muslims under British rule could pray, preach and give the azan. Defensive war stays valid: Ahmadis raised the Furqan Battalion for Kashmir in 1948.
+4. **The Messiah "breaks the cross",** which Ahmadis read as winning by argument; one wording says he lays down war.
+5. **Other Muslim leaders of the period also ruled out armed jihad against the British,** among them Sir Syed, Nazir Husain Dehlvi, Batalvi and Siddiq Hasan Khan.
+6. **He was no favoured client.** He was prosecuted in 1897, and he spent his life refuting the rulers' religion and invited the Queen to Islam.
+
+### If they say... reply
+
+1. **"He abolished jihad."** No: a command with a condition lies dormant while the condition is absent.
+2. **"He called himself the British self-planted sapling."** The phrase referred to his family's long record of loyalty, not to his claim or his community.
+3. **"His praise of the government was excessive."** It came after Sikh rule and while opponents accused him of sedition. Do not deny that the praise is warm; explain it.
+
+### Do not lean on
+
+- "We have returned from the lesser jihad to the greater": graded weak or baseless. Use 25:52 instead.
+- "Lay down war" as if it were the standard text: the usual wording of Bukhari 3448 is "abolish the jizya".
 
 ---
 

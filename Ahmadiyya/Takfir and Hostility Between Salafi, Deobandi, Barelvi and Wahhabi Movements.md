@@ -65,7 +65,15 @@ Two large cross-school declarations push back against takfir and sectarian viole
 - **[Amman Message](https://en.wikipedia.org/wiki/Amman_Message) (2005):** about 200 scholars from over 50 countries recognised eight legal schools. They forbade declaring followers of those schools apostates.
 - **[Paigham-e-Pakistan](https://arabnews.com/node/1227141) (2018):** 1,829 Pakistani scholars from nearly all mainstream sects declared terrorism and suicide attacks un-Islamic. They said differences between sects should stay within scholarly debate ([Dawn](https://dawn.com/news/1383415/ulema-put-their-weight-behind-antiterrorism-edicts)).
 
-## Tips for your report
+## Using this when Ahmadis are called non-Muslim
+
+1. **A takfir fatwa is not by itself proof.** If it were, the three Deobandi founders would be outside Islam too: *Husam al-Haramayn*, which condemned the founder of the Ahmadiyya, also declared them unbelievers.
+2. **Refusing to pray behind or marry one another is not unique to Ahmadis,** as the Deobandi and Barelvi examples above show.
+3. **So ask for the definition,** not the fatwa: what did the Prophet ﷺ say makes a person a Muslim? See "07 - Are Ahmadis Muslims".
+
+**Be ready for:** these groups, though divided among themselves, agree in declaring Ahmadis outside Islam. The answer is point 3: agreement against a small group does not replace the Prophet's ﷺ definition.
+
+## Keeping it fair
 
 - **Separate three things:** formal takfir by named scholars, hostile labelling, and violence by militant groups. None of these speaks for every member of a movement.
 - **"Wahhabi" is usually an insult.** Most Salafis reject the term, and Barelvis have also applied it to Deobandis and Ahl-e-Hadith.

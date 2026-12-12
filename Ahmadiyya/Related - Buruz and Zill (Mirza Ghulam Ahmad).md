@@ -131,6 +131,22 @@ Most Sunni and Shia scholars reject the concept as applied by Ahmad. The main ob
 
 ---
 
+## Defence sheet: replies to these criticisms
+
+*The Ahmadi side, for use in discussion.*
+
+**The position in one sentence:** *ẓill* means that everything the claimant has comes from Muhammad ﷺ, so it limits the claim and takes nothing from him.
+
+1. **"Consensus rules out any prophet."** The mainstream view also expects Jesus, a prophet, after Muhammad ﷺ, and the Prophet ﷺ called the coming Messiah *Nabiyyullah* four times (Muslim 2937). See Part 1.
+2. **"*Ẓill* was only used for saints."** The case does not rest on the Sufi term. It rests on the texts about the Messiah; *ẓill* explains how such a prophet fits with finality.
+3. **"It is prophethood under another name."** He is a *nabi* in the sense of Muslim 2937. The word *ẓilli* states where it comes from and what it excludes: no new law and no independence.
+4. **"It is reincarnation."** No soul is transferred. It is likeness and continuation, as John came "in the spirit and power of Elijah" (Luke 1:17).
+5. **"He changed his position."** *Ek Ghalaṭī kā Izāla* (1901) explains that his denials were of law-bearing and independent prophethood. Admit that his use of the title became clearer over time; do not say nothing changed.
+
+**Be ready for:** the Lahore branch, which uses the same words to say he was *not* a prophet. Quoting "metaphorical" (*majāzī*) passages without the later ones invites that answer.
+
+---
+
 ## 9. How to read this fairly
 
 - **Terms:** *burūz* and *ẓill* are real Sufi terms, so the vocabulary is not made up.

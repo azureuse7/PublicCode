@@ -1,8 +1,35 @@
 # 5. The Disputed Prophecies
 
-*Part 5 of 6 in a series on the main points of dispute between Ahmadi Muslims and mainstream Muslims. It describes the debate; it does not decide it.*
+*Part 5 of 6 in a series on the main points of dispute between Ahmadi Muslims and mainstream Muslims. The defence sheet argues the Ahmadi side; the rest describes the debate and does not decide it.*
 
 > **Note on verse numbers.** Standard numbering is used. In an Ahmadi Quran most verses are one number higher.
+
+---
+
+## Defence sheet: the Ahmadi case in short
+
+*One side's case, for use in discussion. The full account, with the other side's arguments, follows below.*
+
+**The position in one sentence:** the disputed prophecies were warnings with conditions, and the Quran shows God holding back a warned punishment from those who turn.
+
+### Points to make
+
+1. **God may withhold a threatened punishment.** The people of Jonah were spared, and Pharaoh's people had punishment lifted. *Ref: 10:98; 7:134–135; 43:49–50.*
+2. **"Some of what he warns you of will befall you."** *Ref: 40:28.*
+3. **Timing and wording can be misunderstood.** The entry into Makkah came a year later than expected (48:27), and "the longest hand" meant the most generous (Bukhari 1420; Muslim 2452).
+4. **Judge the whole record,** including Lekh Ram, Dowie, the Promised Son and the plague.
+
+### If they say... reply
+
+1. **"Atham outlived the deadline."** The condition ("unless he turned to the truth") was in the original words. He showed fear, refused to swear that he had not turned, and died after the last warning.
+2. **"The marriage to Muhammadi Begum never happened."** It was a warning with a condition ("repent, repent"). Her father died within the time; the family's fear and repentance put off the rest.
+3. **"He prayed that the liar die first, and he died first."** A prayer-duel needs two sides, and Sanaullah publicly refused. It was expressly a prayer, not a revelation. Sanaullah himself argued that liars are given long life.
+
+### Be ready for
+
+- The husband lived for decades. Do not claim that part was fulfilled; the condition is the whole answer.
+- The critics' strongest point on 1907: it was a prayer to God, so it did not need Sanaullah's agreement.
+- "Turning to the truth" cannot be checked from outside, and Atham stayed a Christian.
 
 ---
 

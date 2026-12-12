@@ -1,8 +1,42 @@
 # 3. The Death of Jesus (Wafāt-e-Masīḥ) and His "Second Coming"
 
-*Part 3 of 6 in a series on the main points of dispute between Ahmadi Muslims and mainstream Muslims. It covers the meaning of* tawaffā *and* rafʿ*, the crucifixion verses, the descent hadith and the case on both sides. It describes the debate; it does not decide it.*
+*Part 3 of 6 in a series on the main points of dispute between Ahmadi Muslims and mainstream Muslims. It covers the meaning of* tawaffā *and* rafʿ*, the crucifixion verses, the descent hadith and the case on both sides. The defence sheet argues the Ahmadi side; the rest describes the debate and does not decide it.*
 
 > **Note on verse numbers.** Standard numbering is used. In an Ahmadi Quran most verses are one number higher.
+
+---
+
+## Defence sheet: the Ahmadi case in short
+
+*One side's case, for use in discussion. The full account, with the other side's arguments, follows below.*
+
+**The position in one sentence:** Jesus was put on the cross but did not die on it, died a natural death later, and the promise of his return is fulfilled by another man in his likeness.
+
+### Points to make
+
+1. **5:117.** Jesus will say he watched over his followers only until God "took" him (*tawaffaytanī*); they went astray after that. If he had returned and seen them, his answer would not be true.
+2. **The Prophet ﷺ used the same words about his own death.** *Ref: Bukhari 3349, 4625.*
+3. **3:55.** Ibn ʿAbbas explains *mutawaffīka* as *mumītuka*, "I will cause you to die". *Ref: al-Bukhari, Book of Tafsir.*
+4. **3:144 and Abu Bakr.** To settle that the Prophet ﷺ had died, Abu Bakr recited that messengers before him had passed away. *Ref: Bukhari 4454.*
+5. **5:75 and 21:34.** Jesus and his mother "used to eat food", and no human before was given eternal life.
+6. **"Raised" can mean honoured.** Compare Idris (19:57).
+7. **"Descend" need not mean from the sky.** The Quran says iron, clothing and cattle were "sent down". *Ref: 57:25, 7:26, 39:6.*
+8. **Elijah.** A promised return was fulfilled by John the Baptist. *Ref: Matthew 11:14; 17:10–13.*
+
+### If they say... reply
+
+1. **"Allah raised him to Himself" (4:158).** God is not located in a place, so being raised to Him is honour and nearness, not travel.
+2. **"The descent hadith are *mutawātir*."** We accept the descent hadith. The dispute is who is meant and what "descend" means.
+3. **"*Tawaffā* means to take in full."** Ask for one Quranic use of it for a person taken alive and awake. Where sleep is meant, the verse says so (6:60, 39:42).
+4. **"4:159: all will believe in him before his death."** Early authorities in al-Tabari read "his" as each person's own death.
+
+### Do not lean on
+
+- **The Srinagar tomb:** contested, and the case does not need it.
+- **Ibn Majah 4039** ("no Mahdi but Jesus"): graded very weak.
+- **The 120-year lifespan report:** weak.
+- **The red and brown descriptions alone:** Abu Dawud 4324 (graded *sahih*) describes the *coming* Messiah as reddish-fair, which an opponent can use against the contrast.
+- **Ibn ʿAbbas without context:** his gloss is a note in a chapter, quoted without a full chain, and other reports from him say Jesus was raised alive.
 
 ---
 
@@ -123,7 +157,7 @@ Scholars such as Ibn Kathīr and Anwar Shah Kashmiri (*al-Taṣrīḥ bimā taw�
 - **"Descent" need not mean from the sky.** The Quran uses the same verb (*anzala*, "sent down") for iron (57:25), clothing (7:26), cattle (39:6) and the Prophet himself (65:10–11), meaning something sent with God's favour. None of these fell from the sky. A guest who arrives is a *nazīl*.
 - **Two different descriptions.** In al-Bukhārī, the Jesus the Prophet met during the Ascension (*Miʿrāj*) is reddish with curly hair (3437–3438), while the Messiah he saw in a vision circling the Kaʿba is brown-skinned with straight hair (3440). The Companion Ibn ʿUmar even swore that the Prophet did not call Jesus "red" in that vision (3441). Ahmadis conclude that these are two people: the Israelite Jesus and the coming Messiah.
 - **"Your imam from among you."** "How will you be when the son of Mary comes down among you and your imam is from among you?" (al-Bukhārī 3449); a version in Muslim (155) reads "and he will lead you, from among you". Ahmadis take this to mean that the Messiah himself will be "from among you", a Muslim of this ummah. On the mainstream reading the phrase has to refer to a *second* person (the Mahdi) whom Jesus follows; Ahmadis argue the more natural reading is that the Messiah is the one from among you.
-- **Messiah and Mahdi are one:** "There is no Mahdi except Jesus" (Ibn Mājah 4039).
+- **Messiah and Mahdi are one:** "There is no Mahdi except Jesus" (Ibn Mājah 4039). This report is graded very weak, so do not rest the point on it.
 - **Symbolic tasks:** "breaking the cross" means refuting the doctrine of the crucifixion and atonement by argument (Ahmadis connect this to Mirza Ghulam Ahmad's writings against Christian missionary claims); "killing the swine" means overcoming moral corruption by argument; "abolishing the jizya" (or, in a variant reading Ahmadis cite, "ending war", *yaḍaʿu l-ḥarb*) means there will be no religious wars in his time.
 - **The Ascension vision.** In the Miʿrāj narrations (al-Bukhārī 3887) the Prophet sees Jesus in the second heaven with John the Baptist (Yaḥyā), and Adam, Joseph, Idrīs, Aaron, Moses and Abraham in other heavens. Every other prophet in that vision had died. If the vision shows souls in the hereafter, it shows Jesus among the dead; if it shows living bodies, it would prove that Adam and Moses are physically alive too, which nobody claims.
 - **Jesus's lifespan:** a report in al-Ṭabarānī (collected in *Kanz al-ʿUmmāl*) says Jesus lived 120 years.

@@ -4,6 +4,43 @@
 
 ---
 
+## Defence sheet: the Ahmadi case in short
+
+*One side's case, for use in discussion. The full account, with the other side's arguments, follows below.*
+
+**The position in one sentence:** Muhammad ﷺ is *Khatam an-Nabiyyin* and the final law-bearer; no prophet can come with a new law or independently of him, but a follower who receives everything through him is not shut out.
+
+### Points to make
+
+1. **Everyone makes an exception.** Mainstream Muslims also expect a prophet after Muhammad ﷺ, the returning Jesus. So the question is *which* exception, not whether there is one.
+2. **The Prophet ﷺ called the coming Messiah a prophet.** The Arabic says *Nabiyyullah* ("Prophet of Allah") of him four times. *Ref: Muslim 2937.*
+3. **A *khātam* is a seal, and a seal authenticates.** In the Prophet's ﷺ time it was what made a letter accepted, and it did not stop further letters. This shows how the word was used; it does not by itself define the title. *Ref: Bukhari 65, 7162; Muslim 2092.*
+4. **Quran 4:69** places those who obey "with" (*maʿa*) the prophets, truthful, martyrs and righteous. *Maʿa* can mean "among" (4:146, 3:193).
+5. **Quran 7:35** tells the children of Adam what to do "if messengers come to you". The same Arabic construction (*immā yaʾtiyannakum*) in 2:38 speaks of guidance that did come.
+6. **The title was held before there was anyone to come after.** "I am Allah's servant, in the Mother of the Book *Khatam an-Nabiyyin*, while Adam was still in his clay." So it names a rank, not only a place in time. *Ref: Musnad Ahmad 17163.*
+7. **Not every early scholar read the words as absolute.** Ibn Qutayba explained "no prophet after me" as no prophet who abrogates what he brought. *Ref: Taʾwil Mukhtalif al-Hadith.*
+
+### If they say... reply
+
+1. **"The brick completed the house" (Bukhari 3535; Muslim 2286).** The house is the work of the prophets *before* him, and he completed it. A follower who adds no brick and changes nothing does not reopen it.
+2. **"No prophet after me" at Tabuk (Bukhari 4416; Muslim 2404).** It was said to ʿAli, left in charge of Madinah: he stood to the Prophet as Aaron did to Moses, but without being a prophet. The words themselves are general, so go back to point 1: the mainstream reading has to limit them too.
+3. **"Thirty liars" (Abu Dawud 4252; Tirmidhi 2219).** A warning against false claimants. It does not cancel his own foretelling of a *Nabiyyullah* (Muslim 2937). Test each claimant (see "08 - Tests of a claimant").
+4. **"No prophet after me, but caliphs" (Bukhari 3455).** The subject is who governs after him: caliphs, not a line of ruling prophets as among the Israelites.
+5. **"The religion is perfected" (5:3).** Agreed: the law is complete. A prophet with no new law adds nothing to it.
+6. **"There is consensus."** What all share is that no new law can come. Al-Ghazali claimed a wider consensus; Ibn Qutayba, al-Qari and Ibn Arabi are quoted as reading the words more narrowly.
+
+### Do not lean on
+
+- **Ibn Majah 1511** (Ibrahim "would have been a prophet"): its chain is graded weak or very weak, and a Companion says the opposite (Bukhari 6194).
+- **ʿAʾisha's saying:** her words, not the Prophet's, with a disputed chain.
+- **"*Khatam* never means last":** it can.
+- **The Quran's other seals as proof of authentication:** they shut something (2:7, 36:65). The authenticating sense comes from the reports about letters.
+- **Ibn Qutayba as support for a new claimant:** he was explaining why Jesus, an *earlier* prophet, can return.
+- **Musnad Ahmad 17163 without "in the Mother of the Book":** the words are there, and others read them as "it was decreed that he would be last". The chain is weak on its own.
+- **4:69 without its ending:** it closes "excellent are those as companions", which will be quoted back.
+
+---
+
 ## Why this is the foundational question
 
 Every other disagreement between Ahmadis and mainstream Muslims is downstream of this one. If prophethood is absolutely closed, the claim of Mirza Ghulam Ahmad (as) fails regardless of any other evidence. If it is closed only to independent and law-bearing prophets, the claim becomes possible and must then be assessed on its own merits.
@@ -138,7 +175,7 @@ Mainstream scholars regard this as decisive against the Ahmadi position specific
 ### 3. The warning about claimants
 
 > "There will be thirty liars in my ummah, each of them claiming to be a prophet; and I am *Khatam an-Nabiyyin*, there is no prophet after me."
-> — **Abu Dawud 4252, Tirmidhi (Kitab al-Fitan)**
+> — **Abu Dawud 4252, Tirmidhi 2219**
 
 ### 4. Caliphate, not prophethood, as the successor institution
 
@@ -186,7 +223,7 @@ On the death of the Prophet's ﷺ infant son Ibrahim, it is reported:
 
 Ahmadis argue the statement presupposes that prophethood after Muhammad ﷺ is not inherently impossible.
 
-**Mainstream reply:** the report is graded weak by a number of critics, and al-Nawawi rejected it explicitly on the grounds that it contradicts established texts. Those who accept it argue it explains *why* Ibrahim did not survive — precisely because no prophet comes after.
+**Mainstream reply:** the report is graded weak by a number of critics (al-Albani and Zubair ʿAli Zai grade this chain weak, Shuʿayb al-Arnaʾut very weak), and al-Nawawi rejected it explicitly on the grounds that it contradicts established texts. Those who accept it argue it explains *why* Ibrahim did not survive — precisely because no prophet comes after.
 
 *This is contested ground on both sides, and it is more honest to acknowledge that than to lean heavily on it.*
 

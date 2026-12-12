@@ -4,6 +4,40 @@
 
 ---
 
+## Defence sheet: the Ahmadi case in short
+
+*One side's case, for use in discussion. The full account, with the other side's arguments, follows below.*
+
+**The position in one sentence:** the Messiah and the Mahdi are one person, raised from within this ummah, and many of the signs of his time have already appeared.
+
+### Points to make
+
+1. **"Your imam from among you."** "How will you be when the son of Mary descends among you and your imam is from among you?" It can be read as describing the Messiah himself. One wording says "he will lead you, from among you", and the narrator Ibn Abi Dhiʾb explains: by your Lord's Book and your Prophet's sunna. *Ref: Bukhari 3449; Muslim 155.*
+2. **A promised "return" can be fulfilled by another person.** Elijah was expected back, and Jesus said John the Baptist was that Elijah. *Ref: Matthew 11:14; 17:12–13.*
+3. **Prophecy is often symbolic.** Joseph's stars were his brothers (12:4, 12:100), and the Prophet ﷺ saw knowledge as milk and religion as a shirt (Bukhari 82, 23).
+4. **A man of Persian descent.** On "others of them who have not yet joined them" (62:3) the Prophet ﷺ put his hand on Salman and said that if faith were at the Pleiades, men (or a man) of these people would attain it. *Ref: Bukhari 4897.*
+5. **Signs of the age.** She-camels abandoned (81:4; Muslim 155), the eclipses of 1894, the plague.
+6. **The Dajjal is a system of deception, not one man.** See "The Dajjal as a Metaphor", 30 numbered points.
+
+### If they say... reply
+
+1. **"The Mahdi is a descendant of Fatimah named Muhammad son of ʿAbdullah."** The reports differ in detail and grade. Ahmadis read the name and lineage spiritually: a *burūz* of the Prophet ﷺ carries his name and belongs to his family.
+2. **"Jesus will come down at Damascus."** See Part 3 on what "descend" and "son of Mary" mean.
+3. **"Anything can be called a symbol."** Read symbolically only where the text gives a reason: a vision, a physical impossibility, or reports that clash.
+
+### Be ready for
+
+- **Muslim 156:** Jesus is invited to lead the prayer and declines, saying "some of you are commanders over others". This is the strongest text for two separate figures, and point 1 does not remove it.
+- **Abu Dawud 4282** (graded *hasan sahih*): the man's name and his father's name match the Prophet's. Do not say all Mahdi reports are weak.
+
+### Do not lean on
+
+- The Daraqutni eclipse report (very weak chain, and such eclipses recur).
+- "There is no Mahdi but Jesus" (Ibn Majah 4039, graded very weak).
+- The comet (no source recorded here).
+
+---
+
 ## The shape of the disagreement
 
 This topic is less about a single verse than about **method**: how prophetic language should be read. Mainstream scholarship reads the end-times narrations as describing future events in substantially literal terms. Ahmadis read much of the same material symbolically, and hold that it has already been fulfilled.
@@ -74,7 +108,7 @@ Ahmadis also cite:
 
 ### The plague
 
-The plague epidemic in Punjab from 1897 onward is cited against narrations of pestilence in the Messiah's time, and against the Promised Messiah's own published prophecy of a sign of divine chastisement. Ahmadis also connect **Quran 27:82** (the *dābbat al-arḍ*) to this period.
+The plague epidemic in Punjab from 1897 onward is cited as fulfilling narrations of pestilence in the Messiah's time, and the Promised Messiah's own published prophecy of a sign of divine chastisement. Ahmadis also connect **Quran 27:82** (the *dābbat al-arḍ*) to this period.
 
 **Mainstream reply:** epidemics are historically common and this one was regional; the connection is interpretive rather than evidential.
 
@@ -82,7 +116,7 @@ The plague epidemic in Punjab from 1897 onward is cited against narrations of pe
 
 > **Quran 81:4** — "And when the she-camels, ten months with young, are abandoned."
 >
-> And from the descent narrations: the camel shall be abandoned and not used.
+> And from the descent narrations: "the young she-camels will be left, and no one will go after them" (**Muslim 155**). Some read this as meaning that no one will bother to collect zakat on them.
 
 Ahmadis read this as fulfilled by railways, steamships and motor transport displacing the caravan — including on the routes to the Hajj.
 
@@ -90,7 +124,7 @@ Ahmadis read this as fulfilled by railways, steamships and motor transport displ
 
 ### The comet
 
-Ahmadis cite the appearance of a comet during the period, linked to a report that a comet appeared in the time of Yahya (John the Baptist), the Great Comet of 1882 being the usual reference.
+Ahmadis cite the appearance of a comet during the period, linked to a report that a comet appeared in the time of Yahya (John the Baptist), the Great Comet of 1882 being the usual reference. *(No source for this report is recorded here; find it before using it.)*
 
 ### The Dajjal and Gog and Magog
 
@@ -100,6 +134,8 @@ Ahmadis read:
 - **Gog and Magog** as the dominant global powers of the modern age
 
 **Mainstream reply:** the sahih narrations describe the Dajjal with concrete physical particulars — blind in one eye, with *kāfir* written between his eyes, performing specific deeds over a defined period — which read as a description of an individual rather than a civilisation.
+
+The full case for reading the Dajjal as a metaphor, with replies, is in "The Dajjal as a Metaphor - A Point-by-Point Reference".
 
 ---
 

@@ -14,6 +14,36 @@
 
 **Numbering note.** Ahmadiyya editions count the *Bismillāh* as verse 1, so their citations run one higher than standard (Kufan) numbering. Their "al-Ṣaff: 7" and "al-Ṣaff: 8" are standard 61:6 and 61:7. This document uses standard numbering.
 
+## Defence sheet: read this before arguing 61:6
+
+**There are two Ahmadi presentations. Know which one you are using.**
+
+- **The 1915 addresses** (the source below): the true referent of "Ahmad" is the Promised Messiah, and the Prophet ﷺ is a referent through the attribute of *aḥmadiyyat*.
+- **The Jamaat's Five Volume Commentary** (note 4226): the prophecy "applies to the Holy Prophet", and "as a corollary it may also apply to the Promised Messiah", in whom the Prophet's second manifestation took place. *Ref: [Five Volume Commentary, vol. 5](https://new.alislam.org/library/en/books/quran-english-five-volume-5?page=268).*
+
+The second is far easier to defend: nobody has to deny that the verse is about the Prophet ﷺ.
+
+### Points to make
+
+1. The Prophet ﷺ is Ahmad, and the Promised Messiah has that name only through him.
+2. The Prophet ﷺ spoke of "others" among whom the faith would be recovered (62:3; Bukhari 4897), so a second manifestation has a basis outside 61:6.
+3. The next verse speaks of one "being called to Islam" (61:7), which fits a claimant whom Muslims are calling back.
+4. This is a consequence of his claim, not the proof of it. Establish the claim first (see "08 - Tests of a claimant"), then bring 61:6.
+
+### If they say... reply
+
+1. **"61:7 is a general rule about liars."** Other verses with the same opening have no "while he is being called to Islam"; the added words describe a particular situation.
+2. **"*Islam* there just means submission."** It has the definite article, *al-Islām*, and the plain sense is the religion by that name. The other sense is possible, so present this as a pointer, not a proof.
+3. **"You are arguing in a circle."** On 61:6 alone, yes, it would be. The weight rests on the separate tests of his truthfulness.
+
+### Do not lean on
+
+- *Al-ʿawdu aḥmad* (proof 10): an idiom, not a name.
+- Railways and trade as proofs by themselves.
+- The *Fāraqlīṭ* word-derivation.
+
+---
+
 ## The claim, stated precisely
 
 The Ahmadiyya Muslim Community (Qadian/Rabwah branch) holds that the primary referent is **Mirza Ghulam Ahmad**, not the Prophet Muhammad. The claim is framed as a **name-versus-attribute** distinction rather than a denial:
@@ -107,4 +137,4 @@ Sunni and Shia scholarship rejects the identification, reading Ahmad as Muhammad
 ## Related files
 
 - `Anwar-ul-Khilafat_pages_13-53_English.md` — full English translation of the source pages
-- `Anwaar-e-Khilafat.pdf` — the Urdu original (Nazarat Nashr-o-Isha'at, Qadian, 2016)
+- [Anwaar-e-Khilafat (Urdu original)](https://files.alislam.cloud/urdu/pdf/Anwaar-e-Khilafat.pdf) — Nazarat Nashr-o-Isha'at, Qadian, 2016 (not saved in this folder)

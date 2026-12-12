@@ -9,6 +9,36 @@
 
 **Note on the translation:** This is a working English translation made directly from the Urdu of this edition. It aims to be faithful to the sense and argument rather than word-for-word. Honorifics (ﷺ, ؑ, ؓ) are rendered in the conventional English forms. Bracketed words `[ ]` are added for clarity and are not in the original.
 
+**Note on verse numbers (added to help with citing; not part of the original):** the text counts *Bismillah* as verse 1, so its numbers are one higher than most English Qur'ans. Convert before quoting to someone else.
+
+| In this text | Standard |
+|---|---|
+| 61:2–6 | 61:1–5 |
+| 61:7, 61:8 | 61:6, 61:7 |
+| 61:11, 61:12, 61:13–14, 61:15 | 61:10, 61:11, 61:12–13, 61:14 |
+| 62:3, 62:4 | 62:2, 62:3 |
+| 2:107 | 2:106 |
+| 17:82 | 17:81 |
+| 59:25 | 59:24 |
+
+## Where to find each argument (added index)
+
+| Printed pages | What is argued |
+|---|---|
+| 13–15 | The question. "Ahmad" was the Prophet's ﷺ attribute, not his personal name |
+| 15–29 | The case that his name was Muhammad, not Ahmad (the Gospel wording, p. 20; the Paraclete, p. 21) |
+| 30–38 | First argument: the Promised Messiah's name was Ahmad (ten proofs, pp. 31–36) |
+| 39 | Second: "This is manifest sorcery" |
+| 40–44 | Third, the main one: "while he is being called to Islam" |
+| 45–46 | Fourth: they wish to put out the light "with their mouths" |
+| 46–47 | Fifth: the completing of the light |
+| 47–48 | Sixth: prevailing over all religions |
+| 48–49 | Seventh: the "trade" |
+| 50–52 | Eighth: "Be helpers of Allah" |
+| 52–53 | Ninth: the two raisings in al-Jumu'ah |
+
+**Before quoting:** the explanation of *Fāraqlīṭ* as a Hebrew compound (p. 21 onward) and the statement that "most commentators are agreed" (p. 47) are the author's. Check them independently before relying on them. For the later Jamaat commentary's wording on who the verse applies to, see "Ahmad_Claim_Evidence_Quran_61-6".
+
 ---
 
 ## [Page 13]

@@ -20,7 +20,7 @@ Where does the Quran or the Prophet ﷺ say the exception is "only a prophet app
 
 ### 1. The Prophet ﷺ called the returning Jesus *Nabiyyullah*
 
-In Muslim 2937a he describes what happens when the Messiah returns, and in the Arabic he says *Nabiyyullah*, the Prophet of Allah. (The English translation says "Allah's Messenger", so I'd read the Arabic.) So he used the word *nabi* for someone who appears after his death.
+In Muslim 2937a he describes what happens when the Messiah returns, and in the Arabic he says *Nabiyyullah* ʿIsa, "Allah's prophet Jesus", **four times**. (English translations don't always keep the word "prophet", so I'd read the Arabic.) So he used the word *nabi* for someone who appears after his death.
 
 Usual reply: Jesus was appointed before Muhammad ﷺ and brings no new law, so this doesn't prove that a prophet can come after Muhammad ﷺ.
 
@@ -32,9 +32,7 @@ In his time a seal (*khātam*) was what made a letter accepted. Bukhari 7162 say
 
 That's how I understand *zilli* prophethood: authority that only exists through his seal.
 
-Conclusion: I guess we all agree on this?
-
-Usual reply: the ring was used by caliphs (Bukhari 3455) and no hadith applies this to the title.
+Usual reply: the ring passed to caliphs, not to prophets (compare Bukhari 3455), and no hadith applies the seal ring to the title.
 
 My answer: fair, it shows how the word was used, it doesn't define the title. I'd only use it that way.
 
@@ -50,13 +48,13 @@ My answer: then show me the verse or hadith that takes the "if" away.
 
 ### 4. Musnad Ahmad 17163 / Ibn Hibban 6404
 
-> "I was, with Allah, *Khatam an-Nabiyyin* while Adam was still in his clay."
+> "I am Allah's servant, **in the Mother of the Book** *Khatam an-Nabiyyin*, while Adam was still in his clay."
 
-Graded sahih by al-Albani and al-Hakim (al-Dhahabi agreed), and *sahih li-ghayrihi* by al-Arnaʾut. Nobody existed yet to come after, so I read the title as a rank and not a place in time.
+Graded sahih by al-Albani, and by al-Hakim (al-Dhahabi agreed). Al-Arnaʾut and the Dar al-Salam editors call it *sahih li-ghayrihi*: this chain is weak on its own and stands through supporting reports. Nobody existed yet to come after, so I read the title as a rank and not a place in time.
 
-Usual reply: "written in the Mother of the Book" means it was decreed that he'd be last.
+Usual reply: "in the Mother of the Book" means it was decreed that he'd be last.
 
-My answer: that fits "seal" just as well.
+My answer: that fits "seal" just as well. A sister narration (Musnad Ahmad 17150) also has it without those words, though its chain is weak too. I quote the words in full so nobody can say I cut them.
 
 ---
 
@@ -69,11 +67,11 @@ My answer: that fits "seal" just as well.
 - Ibn Arabi: prophethood hasn't been abolished completely, only the kind that brings a new law (*Futuhat*, vol. 3, p. 103)
 - Shaʿrani, Barkhurdar and Shah Waliullah are quoted along the same lines
 
-Usual reply: none of them accepted a new prophet, and al-Qari had Jesus's return in mind.
+Usual reply: none of them accepted a new prophet, and al-Qari and Ibn Qutayba had Jesus's return in mind.
 
 My answer: that still shows they didn't read the words as absolute. We're back to which exception.
 
-*(Check the Arabic of these quotes before using them; see "Still to check".)*
+*Ibn Qutayba's Arabic is checked: لا نبي بعدي ينسخ ما جئت به ("no prophet after me who abrogates what I brought"). He says it while explaining that Jesus, an earlier prophet, will return, so I shouldn't present him as expecting a new one. The al-Qari and Ibn Arabi quotes still need checking.*
 
 ### 6. Quran 4:69
 
@@ -84,6 +82,8 @@ It's the same group we ask to follow in al-Fatiha (*alladhīna anʿamta ʿalayhi
 Usual reply: *maʿa* means "in company with", in the hereafter.
 
 My answer: *maʿa* also means "among". In 4:146 "they are *maʿa* the believers" means among them, and so does "let us die *maʿa* the righteous" in 3:193. If it only meant company, the same would apply to the truthful, the martyrs and the righteous, and nobody says those can't be reached in this life.
+
+Be ready: the verse ends "excellent are those as companions", and they'll quote it.
 
 ### 7. Quran 40:34
 
@@ -120,9 +120,11 @@ Usual reply: it's about Joseph, and the Seal is given separately.
 
 ## Still to check before I quote any of this
 
-- The al-Qari, Ibn Qutayba and Ibn Arabi quotes (point 5) came from English translations on alislam.org. I need to check the Arabic in the original books.
-- Re-read Quran 5:117, 4:146, 3:193 and Bukhari 3449 to make sure the wording is right.
-- Check the Arabic of Muslim 2937a for how many times *Nabiyyullah* appears before I give a number.
+- The al-Qari and Ibn Arabi quotes (point 5) came from English translations on alislam.org. I need to check the Arabic in the original books. Online sources give different volume and page numbers for the *Futuhat* passage.
+- The page numbers for all three books in point 5.
+- The al-Hakim and al-Dhahabi grading in point 4.
+
+Checked on 11 December 2026: the wording of Quran 5:117, 4:146 and 3:193; Bukhari 3449; the four uses of *Nabiyyullah* in Muslim 2937; Ibn Qutayba's Arabic; the wording of Musnad Ahmad 17163.
 
 ## Where I got things
 
